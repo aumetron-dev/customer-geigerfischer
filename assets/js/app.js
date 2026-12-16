@@ -111,7 +111,7 @@
           }
         });
       },
-      { threshold: 0.12, rootMargin: '0px 0px -8% 0px' }
+      { threshold: 0.01, rootMargin: '0px 0px -5% 0px' }
     );
 
     elements.forEach(function (element) {
@@ -202,7 +202,8 @@
       return;
     }
 
-    state = config.loadState();
+    state = config.createInitialState();
+    config.clearState();
 
     els = {
       app: byId('configuratorApp'),
@@ -292,7 +293,6 @@
       els.resultBack.addEventListener('click', function () {
         state.completed = false;
         state.step = config.TOTAL_STEPS - 1;
-        config.saveState(state);
         render({ focusHeading: true, announce: 'Angaben bearbeiten.' });
       });
     }
@@ -317,10 +317,16 @@
       state.service = requestedService;
       config.clearProjectFields(state);
       state.step = 1;
-      config.saveState(state);
     } else if (state.step === 0 && !state.completed) {
       state.step = 1;
-      config.saveState(state);
+    }
+
+    try {
+      var cleanUrl = new URL(window.location.href);
+      cleanUrl.searchParams.delete('service');
+      window.history.replaceState(null, '', cleanUrl.pathname + cleanUrl.search + cleanUrl.hash);
+    } catch (error) {
+      /* Ohne History-API bleibt der Deep-Link bestehen. */
     }
   }
 
@@ -350,7 +356,6 @@
       }
       state.step = 1;
       state.completed = false;
-      config.saveState(state);
       render({ focusHeading: true, force: true, announce: 'Objekt und Größe.' });
       return;
     }
@@ -365,7 +370,6 @@
       if (getStepIndex() > 0) {
         state.step = getStepIndex() - 1;
         state.completed = false;
-        config.saveState(state);
         render({ focusHeading: true });
       }
     }
@@ -382,7 +386,6 @@
 
     if (stepIndex < config.TOTAL_STEPS - 1) {
       state.step = stepIndex + 1;
-      config.saveState(state);
       render({
         focusHeading: true,
         announce: 'Schritt ' + (state.step + 1) + ' von ' + config.TOTAL_STEPS + '.'
@@ -401,14 +404,12 @@
       }
       state.step = firstInvalid;
       state.completed = false;
-      config.saveState(state);
       render({ focusHeading: true, force: true });
       showErrors(config.validateStep(state, firstInvalid), firstInvalid);
       return;
     }
 
     state.completed = true;
-    config.saveState(state);
     render({ focusHeading: true, announce: 'Ihre unverbindliche Projekteinschätzung ist erstellt.' });
   }
 
@@ -450,7 +451,6 @@
       state.completed = false;
     }
 
-    config.saveState(state);
     hideErrors();
     updateSheet();
   }

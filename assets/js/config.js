@@ -536,7 +536,7 @@
         short: 'Kontakt',
         kicker: 'Schritt 5 · Kontakt',
         title: 'Wohin dürfen wir die Einschätzung schicken?',
-        lead: 'Ihre Angaben bleiben in diesem Browser gespeichert und werden erst beim Öffnen der E-Mail an uns übermittelt.',
+        lead: 'Ihre Angaben bleiben nur in dieser Seitensitzung und werden erst beim Öffnen der E-Mail an uns übermittelt.',
         blocks: [],
         fields: [
           { field: 'name', label: 'Name', type: 'text', placeholder: 'Vor- und Nachname', required: true, autocomplete: 'name', full: false },

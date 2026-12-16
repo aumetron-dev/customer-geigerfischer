@@ -1,18 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 420">
-  <rect width="420" height="420" fill="#e6eaeb"/>
-  <g fill="none" stroke="#111" stroke-opacity=".07"><path d="M0 105h420M0 210h420M0 315h420M105 0v420M210 0v420M315 0v420"/></g>
-  <circle cx="128" cy="112" r="118" fill="#d31125" fill-opacity=".11"/>
-  <path d="M-20 390c70-84 142-116 230-116s164 34 230 116Z" fill="#161617"/>
-  <path d="M152 274c6-44 26-70 58-70s52 26 58 70c-24 24-92 24-116 0Z" fill="#161617"/>
-  <path d="M170 184c0-58 22-98 52-98 36 0 62 46 62 104 0 42-10 78-32 104-20 24-48 34-68 22-20-12-22-40-20-62 2-24 6-38 6-70Z" fill="#161617"/>
-  <path d="M186 166c18-28 50-42 86-38" fill="none" stroke="#e6eaeb" stroke-opacity=".35" stroke-width="2"/>
-  <path d="M188 190h34v20h-34zM238 190h38v20h-38z" fill="none" stroke="#e6eaeb" stroke-opacity=".45" stroke-width="2"/>
-  <path d="M222 200h16" stroke="#e6eaeb" stroke-opacity=".45" stroke-width="2"/>
-  <path d="M180 226c22 22 62 38 106 40" fill="none" stroke="#d31125" stroke-width="3"/>
-  <rect x="24" y="24" width="8" height="70" fill="#d31125"/>
-  <text x="42" y="36" font-family="Inter, Arial, sans-serif" font-size="9" letter-spacing="2" fill="#161617" fill-opacity=".65">GRÜNDER · 1991</text>
-  <text x="42" y="58" font-family="Montserrat, Arial, sans-serif" font-weight="700" font-size="16" fill="#161617">HANS GRETZINGER</text>
-  <text x="42" y="80" font-family="Inter, Arial, sans-serif" font-size="9" letter-spacing="1.6" fill="#161617" fill-opacity=".6">DIPL.-ING. (FH) · BAUSACHVERSTÄNDIGER</text>
-  <circle cx="354" cy="354" r="28" fill="none" stroke="#161617" stroke-opacity=".45"/>
-  <text x="354" y="360" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-weight="700" font-size="13" fill="#161617">HG</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 800" width="640" height="800" role="img" aria-labelledby="phTitle phDesc">
+  <title id="phTitle">Illustratives Porträt von Hans Gretzinger</title>
+  <desc id="phDesc">Warme redaktionelle Illustration einer Person mit grauem Haar und grauem Sakko.</desc>
+  <defs>
+    <linearGradient id="phBg" x1="0" y1="0" x2="0.8" y2="1">
+      <stop stop-color="#f7f8f7"/>
+      <stop offset="1" stop-color="#e0e5e1"/>
+    </linearGradient>
+    <pattern id="phGrid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#161617" stroke-opacity=".055" stroke-width="1"/>
+    </pattern>
+    <clipPath id="phClip"><rect width="640" height="800"/></clipPath>
+  </defs>
+  <g clip-path="url(#phClip)">
+    <rect width="640" height="800" fill="url(#phBg)"/>
+    <rect width="640" height="800" fill="url(#phGrid)"/>
+    <circle cx="154" cy="202" r="208" fill="#d31125" fill-opacity=".06"/>
+    <path d="M54 700h532M54 728h532" stroke="#161617" stroke-opacity=".1" stroke-width="1"/>
+    <path d="M58 800c18-136 104-226 208-246l54 68 54-68c104 20 190 110 208 246Z" fill="#4b5661"/>
+    <path d="M254 556l66 68 66-68 42 42-28 202H240l-28-202Z" fill="#f6f8f8"/>
+    <path d="M268 564l52 60 52-60-20-28-32 32-32-32Z" fill="#dbe2e4"/>
+    <path d="M286 438h68v72c0 30-18 50-34 50s-34-20-34-50Z" fill="#d4a382"/>
+    <path d="M288 470c20 14 44 14 64 0v17c-20 11-44 11-64 0Z" fill="#b17859" fill-opacity=".36"/>
+    <ellipse cx="222" cy="350" rx="18" ry="24" fill="#e4bda0"/>
+    <ellipse cx="418" cy="350" rx="18" ry="24" fill="#e4bda0"/>
+    <ellipse cx="320" cy="346" rx="102" ry="130" fill="#e9c4a7"/>
+    <path d="M216 328c2-108 46-172 104-172 62 0 102 58 106 160-20-28-48-46-84-54-52-12-96 8-126 66Z" fill="#9a9993"/>
+    <path d="M226 328c-8 24-8 50 0 74M414 328c8 24 8 50 0 74" fill="none" stroke="#9a9993" stroke-width="10" stroke-linecap="round"/>
+    <path d="M268 348c10-7 24-7 34 0M358 348c10-7 24-7 34 0" fill="none" stroke="#3c322d" stroke-width="4" stroke-linecap="round"/>
+    <path d="M316 368c4 10 6 16 2 22" fill="none" stroke="#bc896b" stroke-width="3" stroke-linecap="round"/>
+    <path d="M292 410c16 12 40 12 56 0" fill="none" stroke="#965f4e" stroke-width="4" stroke-linecap="round"/>
+    <path d="M270 620l-34 180M370 620l34 180" stroke="#3b454f" stroke-width="3" fill="none"/>
+    <path d="M178 720h16v18h-16z" fill="#d31125"/>
+  </g>
 </svg>

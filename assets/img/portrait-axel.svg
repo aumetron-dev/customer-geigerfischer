@@ -1,33 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 800">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 800" width="640" height="800" role="img" aria-labelledby="paTitle paDesc">
+  <title id="paTitle">Illustratives Porträt von Axel Geiger</title>
+  <desc id="paDesc">Warme redaktionelle Illustration einer Person mit kurzem Haar und blauem Sakko.</desc>
   <defs>
-    <pattern id="aGrid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M32 0H0V32" fill="none" stroke="#111" stroke-opacity=".07" stroke-width="1"/>
-    </pattern>
-    <linearGradient id="aFade" x1="0" y1="0" x2="0" y2="1">
-      <stop stop-color="#e9eceb"/>
-      <stop offset="1" stop-color="#ced5d3"/>
+    <linearGradient id="paBg" x1="0" y1="0" x2="0.8" y2="1">
+      <stop stop-color="#f8fafb"/>
+      <stop offset="1" stop-color="#e2e8ea"/>
     </linearGradient>
-    <clipPath id="aFrame"><rect width="640" height="800"/></clipPath>
+    <pattern id="paGrid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#161617" stroke-opacity=".055" stroke-width="1"/>
+    </pattern>
+    <clipPath id="paClip"><rect width="640" height="800"/></clipPath>
   </defs>
-  <g clip-path="url(#aFrame)">
-    <rect width="640" height="800" fill="url(#aFade)"/>
-    <rect width="640" height="800" fill="url(#aGrid)"/>
-    <circle cx="170" cy="220" r="230" fill="#d31125" fill-opacity=".1"/>
-    <path d="M-50 700C90 580 210 534 320 534S560 604 690 780V860H-50Z" fill="#161617"/>
-    <path d="M242 534c6-80 40-126 78-126s72 46 78 126c-34 32-122 32-156 0Z" fill="#161617"/>
-    <path d="M274 352c0-102 38-170 92-170 58 0 98 74 98 178 0 70-10 130-44 178-32 46-80 66-116 48-36-18-38-64-34-104 4-46 4-80 4-130Z" fill="#161617"/>
-    <path d="M282 310c26-52 70-83 134-83 30 0 54 15 67 40" fill="none" stroke="#e9eceb" stroke-opacity=".3" stroke-width="2"/>
-    <path d="M298 326h52v34h-52zM370 326h58v34h-58z" fill="none" stroke="#e9eceb" stroke-opacity=".46" stroke-width="2.4"/>
-    <path d="M350 343h20" stroke="#e9eceb" stroke-opacity=".46" stroke-width="2.4"/>
-    <path d="M286 430c32 38 94 70 172 74" fill="none" stroke="#d31125" stroke-width="4"/>
-    <path d="M274 452c38 48 112 90 194 94" fill="none" stroke="#e9eceb" stroke-opacity=".28" stroke-width="2"/>
-    <path d="M262 478c42 54 126 100 214 104" fill="none" stroke="#e9eceb" stroke-opacity=".16" stroke-width="2"/>
-    <rect x="56" y="56" width="12" height="112" fill="#d31125"/>
-    <text x="84" y="72" font-family="Inter, Arial, sans-serif" font-size="11" letter-spacing="2.8" fill="#161617" fill-opacity=".65">PARTNER · SEIT 2014</text>
-    <text x="84" y="94" font-family="Montserrat, Arial, sans-serif" font-weight="700" font-size="22" letter-spacing="1.2" fill="#161617">AXEL</text>
-    <text x="84" y="120" font-family="Montserrat, Arial, sans-serif" font-weight="700" font-size="22" letter-spacing="1.2" fill="#161617">GEIGER</text>
-    <text x="56" y="742" font-family="Inter, Arial, sans-serif" font-size="11" letter-spacing="2.4" fill="#e9eceb" fill-opacity=".72">DIPL.-ING. (FH) · B.ENG. · M.ENG. · BERATENDER INGENIEUR BYIK</text>
-    <circle cx="552" cy="688" r="44" fill="none" stroke="#e9eceb" stroke-opacity=".45"/>
-    <text x="552" y="696" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-weight="700" font-size="20" fill="#e9eceb">AG</text>
+  <g clip-path="url(#paClip)">
+    <rect width="640" height="800" fill="url(#paBg)"/>
+    <rect width="640" height="800" fill="url(#paGrid)"/>
+    <circle cx="148" cy="196" r="206" fill="#d31125" fill-opacity=".065"/>
+    <path d="M54 700h532M54 728h532" stroke="#161617" stroke-opacity=".1" stroke-width="1"/>
+    <path d="M58 800c18-136 104-226 208-246l54 68 54-68c104 20 190 110 208 246Z" fill="#33404f"/>
+    <path d="M254 556l66 68 66-68 42 42-28 202H240l-28-202Z" fill="#f7f9fa"/>
+    <path d="M268 564l52 60 52-60-20-28-32 32-32-32Z" fill="#dce4e8"/>
+    <path d="M286 438h68v72c0 30-18 50-34 50s-34-20-34-50Z" fill="#d6a583"/>
+    <path d="M288 470c20 14 44 14 64 0v17c-20 11-44 11-64 0Z" fill="#b47a5a" fill-opacity=".36"/>
+    <ellipse cx="222" cy="350" rx="18" ry="24" fill="#e6bea0"/>
+    <ellipse cx="418" cy="350" rx="18" ry="24" fill="#e6bea0"/>
+    <ellipse cx="320" cy="346" rx="102" ry="130" fill="#ecc7a9"/>
+    <path d="M218 332c-2-108 44-174 106-174 62 0 102 58 106 158-22-22-48-36-78-40-58-8-104 12-134 56Z" fill="#3f3936"/>
+    <path d="M226 332c-8 26-8 52 0 78" fill="none" stroke="#3f3936" stroke-width="10" stroke-linecap="round"/>
+    <path d="M414 332c8 26 8 52 0 78" fill="none" stroke="#3f3936" stroke-width="10" stroke-linecap="round"/>
+    <path d="M268 348c10-7 24-7 34 0M358 348c10-7 24-7 34 0" fill="none" stroke="#382b25" stroke-width="4" stroke-linecap="round"/>
+    <path d="M316 368c4 10 6 16 2 22" fill="none" stroke="#be8a6c" stroke-width="3" stroke-linecap="round"/>
+    <path d="M292 410c16 12 40 12 56 0" fill="none" stroke="#965f4e" stroke-width="4" stroke-linecap="round"/>
+    <path d="M270 620l-34 180M370 620l34 180" stroke="#25303d" stroke-width="3" fill="none"/>
+    <path d="M178 726h16v16h-16z" fill="#d31125"/>
   </g>
 </svg>

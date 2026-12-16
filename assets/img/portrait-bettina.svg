@@ -1,33 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 800">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 800" width="640" height="800" role="img" aria-labelledby="pbTitle pbDesc">
+  <title id="pbTitle">Illustratives Porträt von Bettina Geiger-Fischer</title>
+  <desc id="pbDesc">Warme redaktionelle Illustration einer Person mit dunklem Haar und rotem Blazer.</desc>
   <defs>
-    <pattern id="pGrid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M32 0H0V32" fill="none" stroke="#111" stroke-opacity=".07" stroke-width="1"/>
-    </pattern>
-    <linearGradient id="pFade" x1="0" y1="0" x2="0" y2="1">
-      <stop stop-color="#f0ece4"/>
-      <stop offset="1" stop-color="#dcd4c7"/>
+    <linearGradient id="pbBg" x1="0" y1="0" x2="0.8" y2="1">
+      <stop stop-color="#fcf8f1"/>
+      <stop offset="1" stop-color="#eadfd1"/>
     </linearGradient>
-    <clipPath id="frame"><rect width="640" height="800"/></clipPath>
+    <pattern id="pbGrid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#161617" stroke-opacity=".055" stroke-width="1"/>
+    </pattern>
+    <clipPath id="pbClip"><rect width="640" height="800"/></clipPath>
   </defs>
-  <g clip-path="url(#frame)">
-    <rect width="640" height="800" fill="url(#pFade)"/>
-    <rect width="640" height="800" fill="url(#pGrid)"/>
-    <circle cx="470" cy="230" r="230" fill="#d31125" fill-opacity=".1"/>
-    <path d="M-50 680C90 560 210 520 320 520S560 590 690 760V860H-50Z" fill="#161617"/>
-    <path d="M240 520c8-78 40-120 80-120s72 42 80 120c-34 30-126 30-160 0Z" fill="#161617"/>
-    <path d="M266 350c0-95 38-162 94-162 62 0 100 79 100 186 0 66-12 128-48 178-36 50-86 75-124 55-34-18-38-68-36-112 2-50 14-95 14-145Z" fill="#161617"/>
-    <path d="M286 322c30-46 82-68 142-56" fill="none" stroke="#f0ece4" stroke-opacity=".28" stroke-width="2"/>
-    <path d="M270 404c28 40 90 76 168 80" fill="none" stroke="#d31125" stroke-width="4"/>
-    <path d="M258 426c34 50 110 94 190 98" fill="none" stroke="#f0ece4" stroke-opacity=".28" stroke-width="2"/>
-    <path d="M246 452c38 56 124 104 210 108" fill="none" stroke="#f0ece4" stroke-opacity=".16" stroke-width="2"/>
-    <path d="M338 188c24-44 78-58 122-42" fill="none" stroke="#f0ece4" stroke-opacity=".2" stroke-width="2"/>
-    <path d="M418 256c12 22 10 46-4 62" fill="none" stroke="#f0ece4" stroke-opacity=".26" stroke-width="2"/>
-    <rect x="56" y="56" width="12" height="112" fill="#d31125"/>
-    <text x="84" y="72" font-family="Inter, Arial, sans-serif" font-size="11" letter-spacing="2.8" fill="#161617" fill-opacity=".65">PARTNERIN · SEIT 2014</text>
-    <text x="84" y="94" font-family="Montserrat, Arial, sans-serif" font-weight="700" font-size="22" letter-spacing="1.2" fill="#161617">BETTINA</text>
-    <text x="84" y="120" font-family="Montserrat, Arial, sans-serif" font-weight="700" font-size="22" letter-spacing="1.2" fill="#161617">GEIGER-FISCHER</text>
-    <text x="56" y="742" font-family="Inter, Arial, sans-serif" font-size="11" letter-spacing="2.4" fill="#f0ece4" fill-opacity=".72">DIPL.-ING. (UNIV.) · BERATENDE INGENIEURIN BYIK</text>
-    <circle cx="552" cy="688" r="44" fill="none" stroke="#f0ece4" stroke-opacity=".45"/>
-    <text x="552" y="696" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-weight="700" font-size="20" fill="#f0ece4">BG</text>
+  <g clip-path="url(#pbClip)">
+    <rect width="640" height="800" fill="url(#pbBg)"/>
+    <rect width="640" height="800" fill="url(#pbGrid)"/>
+    <circle cx="492" cy="188" r="214" fill="#d31125" fill-opacity=".075"/>
+    <path d="M54 700h532M54 728h532" stroke="#161617" stroke-opacity=".1" stroke-width="1"/>
+    <path d="M212 520c0-154 40-248 108-248s108 94 112 248c-4 96-30 172-76 224H288c-46-52-72-128-76-224Z" fill="#584034"/>
+    <path d="M60 800c18-136 102-224 206-244l54 66 54-66c104 20 188 108 206 244Z" fill="#9f1d2d"/>
+    <path d="M254 558l66 66 66-66 42 40-27 202H239l-27-202Z" fill="#faf7f1"/>
+    <path d="M268 566l52 58 52-58-20-28-32 32-32-32Z" fill="#e4ddd2"/>
+    <path d="M286 438h68v72c0 30-18 50-34 50s-34-20-34-50Z" fill="#d8a887"/>
+    <path d="M288 470c20 14 44 14 64 0v17c-20 11-44 11-64 0Z" fill="#b97c5d" fill-opacity=".38"/>
+    <ellipse cx="222" cy="352" rx="18" ry="24" fill="#e7c0a3"/>
+    <ellipse cx="418" cy="352" rx="18" ry="24" fill="#e7c0a3"/>
+    <ellipse cx="320" cy="346" rx="102" ry="130" fill="#edc9ab"/>
+    <path d="M222 320c10-98 48-150 106-150 64 0 100 48 110 142-30-36-72-52-124-48-30 3-62 24-92 56Z" fill="#584034"/>
+    <path d="M232 292c36-52 84-78 144-72 32 3 56 17 74 42-20-50-60-82-116-82-62 0-100 42-102 112Z" fill="#6a4a3a"/>
+    <path d="M270 344c10-8 24-8 34 0M356 344c10-8 24-8 34 0" fill="none" stroke="#3d2a23" stroke-width="4" stroke-linecap="round"/>
+    <path d="M316 366c4 10 6 16 2 22" fill="none" stroke="#c18d6f" stroke-width="3" stroke-linecap="round"/>
+    <path d="M290 410c18 14 42 14 60 0" fill="none" stroke="#965f4e" stroke-width="4" stroke-linecap="round"/>
+    <path d="M270 618l-32 182M370 618l32 182" stroke="#7f1522" stroke-width="3" fill="none"/>
+    <circle cx="176" cy="748" r="5" fill="#d31125"/>
   </g>
 </svg>

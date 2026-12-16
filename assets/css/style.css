@@ -1,6 +1,6 @@
 /* ==========================================================================
    Geiger-Fischer Ingenieurpartnerschaft – Designsystem
-   Marke: Rot #d31125, Tiefschwarz #09090a, Papier #f7f5f0
+   Marke: Rot #d31125, Text #0b0b0c, Weiß #ffffff / Hellgrau #f5f5f3
    Typografie: Montserrat (Display), Inter (Lauftext)
    ========================================================================== */
 
@@ -40,9 +40,9 @@
   --line: rgba(11, 11, 12, 0.13);
   --line-strong: rgba(11, 11, 12, 0.24);
   --line-dark: rgba(255, 255, 255, 0.14);
-  --paper: #f7f5f0;
-  --paper-2: #efebe4;
-  --paper-3: #e5dfd5;
+  --paper: #ffffff;
+  --paper-2: #f5f5f3;
+  --paper-3: #e8e8e5;
   --white: #ffffff;
   --dark: #09090a;
   --dark-2: #111113;
@@ -130,6 +130,7 @@ h6 {
   line-height: 1.05;
   letter-spacing: -0.025em;
   text-wrap: balance;
+  overflow-wrap: break-word;
 }
 
 ul,
@@ -386,17 +387,17 @@ figure {
   top: 0;
   z-index: 1000;
   height: var(--header-h);
-  background: rgba(9, 9, 10, 0.94);
-  color: var(--white);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.96);
+  color: var(--ink);
+  border-bottom: 4px solid var(--red);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
   transition: background 0.3s ease, box-shadow 0.3s ease;
 }
 
 .site-header.is-scrolled {
-  background: rgba(9, 9, 10, 0.985);
-  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.22);
+  background: rgba(255, 255, 255, 0.99);
+  box-shadow: 0 12px 30px rgba(11, 11, 12, 0.1);
 }
 
 .header-inner {
@@ -415,9 +416,9 @@ figure {
 }
 
 .brand-logo {
-  width: 244px;
-  height: auto;
-  color: var(--white);
+  width: 198px;
+  height: 36px;
+  object-fit: contain;
 }
 
 .brand-mark {
@@ -435,7 +436,7 @@ figure {
 .primary-nav a {
   position: relative;
   padding: 10px 13px;
-  color: rgba(255, 255, 255, 0.76);
+  color: var(--graphite);
   font-size: 0.9rem;
   font-weight: 500;
   white-space: nowrap;
@@ -457,7 +458,7 @@ figure {
 
 .primary-nav a:hover,
 .primary-nav a[aria-current="page"] {
-  color: var(--white);
+  color: var(--ink);
 }
 
 .primary-nav a:hover::after,
@@ -476,14 +477,14 @@ figure {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  color: rgba(255, 255, 255, 0.74);
+  color: var(--graphite);
   font-size: 0.84rem;
   font-weight: 500;
   transition: color 0.2s ease;
 }
 
 .header-phone:hover {
-  color: var(--white);
+  color: var(--red);
 }
 
 .header-phone svg {
@@ -497,9 +498,9 @@ figure {
   width: 46px;
   height: 46px;
   padding: 0;
-  border: 1px solid rgba(255, 255, 255, 0.2);
+  border: 1px solid var(--line-strong);
   background: transparent;
-  color: var(--white);
+  color: var(--ink);
   align-items: center;
   justify-content: center;
 }
@@ -552,8 +553,8 @@ figure {
   z-index: 999;
   display: none;
   padding: 28px 20px 40px;
-  background: var(--dark);
-  color: var(--white);
+  background: var(--white);
+  color: var(--ink);
   overflow-y: auto;
   visibility: hidden;
   pointer-events: none;
@@ -575,7 +576,7 @@ figure {
   align-items: center;
   justify-content: space-between;
   padding: 18px 2px;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  border-bottom: 1px solid var(--line);
   font-family: var(--display);
   font-size: 1.45rem;
   font-weight: 600;
@@ -593,7 +594,7 @@ figure {
   display: grid;
   gap: 6px;
   margin-top: 30px;
-  color: rgba(255, 255, 255, 0.58);
+  color: var(--muted);
   font-size: 0.92rem;
 }
 
@@ -616,17 +617,17 @@ figure {
 .hero {
   position: relative;
   overflow: hidden;
-  background: var(--dark);
-  color: var(--white);
-  padding: clamp(70px, 9vw, 120px) 0 clamp(64px, 8vw, 104px);
+  background: var(--white);
+  color: var(--ink);
+  padding: clamp(56px, 7vw, 92px) 0 clamp(48px, 6vw, 78px);
 }
 
 .hero::before {
   content: "";
   position: absolute;
   inset: 0;
-  background: radial-gradient(circle at 76% 42%, rgba(211, 17, 37, 0.17), transparent 34%),
-    linear-gradient(115deg, rgba(255, 255, 255, 0.03), transparent 42%);
+  background: radial-gradient(circle at 82% 38%, rgba(211, 17, 37, 0.08), transparent 36%),
+    linear-gradient(115deg, rgba(11, 11, 12, 0.02), transparent 42%);
   pointer-events: none;
 }
 
@@ -637,7 +638,7 @@ figure {
   right: 0;
   bottom: 0;
   height: 1px;
-  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.24), transparent);
+  background: var(--line);
 }
 
 .hero-grid {
@@ -670,7 +671,7 @@ figure {
 .hero-lead {
   max-width: 56ch;
   margin-bottom: 34px;
-  color: rgba(255, 255, 255, 0.72);
+  color: var(--graphite);
   font-size: clamp(1.04rem, 1.35vw, 1.22rem);
   line-height: 1.65;
 }
@@ -687,14 +688,14 @@ figure {
   flex-wrap: wrap;
   gap: 10px 26px;
   padding-top: 24px;
-  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  border-top: 1px solid var(--line);
 }
 
 .hero-proof li {
   display: inline-flex;
   align-items: center;
   gap: 9px;
-  color: rgba(255, 255, 255, 0.68);
+  color: var(--muted);
   font-size: 0.86rem;
 }
 
@@ -709,45 +710,44 @@ figure {
 .hero-visual {
   position: relative;
   z-index: 1;
-  min-height: 480px;
+  align-self: stretch;
+  height: 100%;
+  max-height: 520px;
+  min-height: 0;
   display: flex;
-  align-items: center;
+  align-items: stretch;
   justify-content: center;
+  border: 1px solid var(--line);
+  background: var(--paper-2);
+  box-shadow: var(--shadow);
+  overflow: hidden;
 }
 
-.hero-blueprint {
-  width: 128%;
-  max-width: none;
-  transform: translateX(2%);
-  filter: drop-shadow(0 30px 60px rgba(0, 0, 0, 0.35));
-  animation: blueprintFloat 9s ease-in-out infinite;
-}
-
-@keyframes blueprintFloat {
-  0%,
-  100% {
-    transform: translateX(2%) translateY(0);
-  }
-  50% {
-    transform: translateX(2%) translateY(-10px);
-  }
+.hero-photo {
+  width: 100%;
+  height: 100%;
+  min-height: 430px;
+  max-height: 520px;
+  object-fit: cover;
+  object-position: 58% 52%;
 }
 
 .hero-stamp {
   position: absolute;
-  right: 0;
-  bottom: 4%;
+  right: 18px;
+  bottom: 18px;
   display: grid;
   gap: 3px;
-  padding: 18px 20px;
-  border: 1px solid rgba(255, 255, 255, 0.18);
-  background: rgba(9, 9, 10, 0.72);
+  padding: 16px 18px;
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.94);
   backdrop-filter: blur(10px);
   font-family: var(--mono);
   font-size: 0.66rem;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: rgba(255, 255, 255, 0.62);
+  color: var(--muted);
+  box-shadow: 0 12px 30px rgba(11, 11, 12, 0.12);
 }
 
 .hero-stamp strong {
@@ -757,7 +757,7 @@ figure {
   font-size: 1.26rem;
   letter-spacing: -0.02em;
   text-transform: none;
-  color: var(--white);
+  color: var(--ink);
 }
 
 /* ---------- Trust-Strip ---------- */
@@ -820,8 +820,8 @@ figure {
 }
 
 .section--dark {
-  background: var(--dark);
-  color: var(--white);
+  background: var(--paper-2);
+  color: var(--ink);
 }
 
 .section--tight {
@@ -850,7 +850,23 @@ figure {
 }
 
 .section-head--dark .lead {
-  color: rgba(255, 255, 255, 0.68);
+  color: var(--graphite);
+}
+
+.section-head--process {
+  grid-template-columns: minmax(0, 1.35fr) minmax(250px, 0.65fr);
+  align-items: end;
+}
+
+.process-heading {
+  max-width: 100%;
+  font-size: clamp(2rem, 3.7vw, 3.35rem);
+  overflow-wrap: break-word;
+  hyphens: manual;
+}
+
+.section--paper + .section--paper {
+  padding-top: 0;
 }
 
 /* ---------- Services ---------- */
@@ -988,18 +1004,18 @@ figure {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 1px;
-  background: var(--line-dark);
-  border: 1px solid var(--line-dark);
+  background: var(--line);
+  border: 1px solid var(--line);
 }
 
 .process-step {
   padding: clamp(24px, 2.5vw, 34px);
-  background: var(--dark);
+  background: var(--white);
   transition: background 0.3s ease;
 }
 
 .process-step:hover {
-  background: var(--dark-2);
+  background: var(--paper-2);
 }
 
 .process-num {
@@ -1023,13 +1039,13 @@ figure {
 
 .process-step h3 {
   margin-bottom: 12px;
-  color: var(--white);
+  color: var(--ink);
   font-size: 1.22rem;
   letter-spacing: -0.02em;
 }
 
 .process-step p {
-  color: rgba(255, 255, 255, 0.58);
+  color: var(--muted);
   font-size: 0.9rem;
   line-height: 1.6;
 }
@@ -1201,7 +1217,7 @@ figure {
 
 .founder-portrait {
   position: relative;
-  aspect-ratio: 4 / 5;
+  height: 100%;
   min-height: 0;
   background: linear-gradient(#f0ece4, #dcd4c7);
   overflow: hidden;
@@ -1210,7 +1226,7 @@ figure {
 .founder-portrait img {
   width: 100%;
   height: 100%;
-  object-fit: contain;
+  object-fit: cover;
   object-position: center;
   transition: transform 0.8s var(--ease);
 }
@@ -1281,8 +1297,9 @@ figure {
   bottom: 12px;
   margin: 0;
   padding: 8px 10px;
-  background: rgba(9, 9, 10, 0.76);
-  color: rgba(255, 255, 255, 0.78);
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.92);
+  color: var(--graphite);
   font-family: var(--mono);
   font-size: 0.58rem;
   letter-spacing: 0.06em;
@@ -1342,7 +1359,7 @@ figure {
 }
 
 .founder-card--compact .founder-portrait {
-  aspect-ratio: 1;
+  aspect-ratio: 4 / 5;
 }
 
 .founder-card--compact .founder-copy {
@@ -1367,6 +1384,48 @@ figure {
   margin-top: 16px;
   padding-top: 16px;
   font-size: 0.78rem;
+}
+
+.origin-portraits {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  align-self: stretch;
+}
+
+.origin-portrait {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--line);
+  background: var(--white);
+  overflow: hidden;
+}
+
+.origin-portrait img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+}
+
+.origin-portrait figcaption {
+  padding: 11px 13px 12px;
+  border-top: 1px solid var(--line);
+}
+
+.origin-portrait strong {
+  display: block;
+  font-family: var(--display);
+  font-size: 0.9rem;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+}
+
+.origin-portrait span {
+  display: block;
+  margin-top: 2px;
+  color: var(--muted);
+  font-size: 0.76rem;
 }
 
 .team-grid {
@@ -1426,8 +1485,10 @@ figure {
 .cta-band {
   position: relative;
   overflow: hidden;
-  background: var(--red);
-  color: var(--white);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  background: var(--paper-2);
+  color: var(--ink);
   padding: clamp(56px, 7vw, 92px) 0;
 }
 
@@ -1435,8 +1496,8 @@ figure {
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(115deg, rgba(0, 0, 0, 0.2), transparent 45%),
-    repeating-linear-gradient(90deg, transparent 0 79px, rgba(255, 255, 255, 0.08) 79px 80px);
+  background: linear-gradient(115deg, rgba(211, 17, 37, 0.04), transparent 45%),
+    repeating-linear-gradient(90deg, transparent 0 79px, rgba(211, 17, 37, 0.05) 79px 80px);
   pointer-events: none;
 }
 
@@ -1456,7 +1517,7 @@ figure {
 
 .cta-band p {
   max-width: 46ch;
-  color: rgba(255, 255, 255, 0.82);
+  color: var(--graphite);
 }
 
 .cta-actions {
@@ -1466,28 +1527,18 @@ figure {
   flex: none;
 }
 
-.cta-band .btn--light {
-  --btn-bg: var(--white);
-  --btn-fg: var(--ink);
-  --btn-border: var(--white);
-}
-
-.cta-band .btn--light:hover {
-  background: var(--ink);
-  color: var(--white);
-  border-color: var(--ink);
-  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.24);
-}
-
 /* ---------- Kontakt ---------- */
 
 .contact-grid {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   gap: clamp(28px, 5vw, 80px);
+  align-items: stretch;
 }
 
 .contact-card {
+  display: flex;
+  flex-direction: column;
   padding: clamp(26px, 3.5vw, 42px);
   border: 1px solid var(--line);
   background: var(--white);
@@ -1532,49 +1583,58 @@ figure {
   border-color: currentColor;
 }
 
+.contact-map-wrap {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  border: 1px solid var(--line);
+  background: var(--white);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+
 .contact-map {
   position: relative;
-  min-height: 360px;
-  border: 1px solid var(--line);
+  flex: 1 1 auto;
+  min-height: 460px;
   background: var(--paper-2);
   overflow: hidden;
 }
 
-.contact-map svg {
-  width: 100%;
-  height: 100%;
+.contact-map iframe {
   position: absolute;
   inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
 }
 
-.contact-map__pin {
-  position: absolute;
-  left: 54%;
-  top: 47%;
-  z-index: 2;
+.contact-map__route {
   display: flex;
   align-items: center;
-  gap: 10px;
-  padding: 10px 14px;
-  background: var(--ink);
-  color: var(--white);
-  font-size: 0.8rem;
-  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+  justify-content: space-between;
+  gap: 12px;
+  padding: 15px 18px;
+  border-top: 1px solid var(--line);
+  background: var(--white);
+  color: var(--ink);
+  font-size: 0.86rem;
+  font-weight: 600;
+  transition: color 0.2s ease, background 0.2s ease;
 }
 
-.contact-map__pin::before {
-  content: "";
-  width: 8px;
-  height: 8px;
-  background: var(--red);
-  transform: rotate(45deg);
+.contact-map__route:hover {
+  background: var(--paper-2);
+  color: var(--red);
 }
 
 /* ---------- Footer ---------- */
 
 .site-footer {
-  background: var(--dark);
-  color: var(--white);
+  border-top: 1px solid var(--line);
+  background: var(--paper-2);
+  color: var(--ink);
   padding: 68px 0 28px;
 }
 
@@ -1583,29 +1643,30 @@ figure {
   grid-template-columns: minmax(0, 1.35fr) repeat(3, minmax(0, 0.65fr));
   gap: 38px;
   padding-bottom: 48px;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  border-bottom: 1px solid var(--line);
 }
 
 .footer-brand .brand-logo {
-  width: 250px;
+  width: 198px;
+  height: 36px;
   margin-bottom: 20px;
 }
 
 .footer-brand p {
   max-width: 38ch;
-  color: rgba(255, 255, 255, 0.56);
+  color: var(--muted);
   font-size: 0.88rem;
 }
 
 .footer-brand .footer-note {
   margin-top: 12px;
-  color: rgba(255, 255, 255, 0.4);
+  color: var(--muted);
   font-size: 0.78rem;
 }
 
 .footer-col h3 {
   margin-bottom: 16px;
-  color: rgba(255, 255, 255, 0.5);
+  color: var(--muted);
   font-family: var(--mono);
   font-size: 0.66rem;
   font-weight: 600;
@@ -1620,13 +1681,13 @@ figure {
 
 .footer-col a,
 .footer-col span {
-  color: rgba(255, 255, 255, 0.76);
+  color: var(--graphite);
   font-size: 0.88rem;
   transition: color 0.2s ease;
 }
 
 .footer-col a:hover {
-  color: var(--white);
+  color: var(--red);
 }
 
 .footer-bottom {
@@ -1635,12 +1696,12 @@ figure {
   justify-content: space-between;
   gap: 18px;
   padding-top: 24px;
-  color: rgba(255, 255, 255, 0.42);
+  color: var(--muted);
   font-size: 0.78rem;
 }
 
 .footer-bottom a:hover {
-  color: var(--white);
+  color: var(--red);
 }
 
 .footer-legal {
@@ -1724,7 +1785,8 @@ figure {
 
   .founder-portrait {
     aspect-ratio: 4 / 5;
-    max-height: 640px;
+    height: auto;
+    max-height: 520px;
   }
 
   .founder-portrait img {
@@ -1751,19 +1813,21 @@ figure {
   }
 
   .hero-visual {
-    min-height: 380px;
+    height: 340px;
+    max-height: 340px;
+    min-height: 0;
     order: -1;
   }
 
-  .hero-blueprint {
-    width: 112%;
-    transform: none;
-    animation: none;
+  .hero-photo {
+    height: 340px;
+    min-height: 0;
+    max-height: 340px;
   }
 
   .hero-stamp {
     right: 12px;
-    bottom: 0;
+    bottom: 12px;
   }
 
   .section-head {
@@ -1845,7 +1909,8 @@ figure {
   }
 
   .brand-logo {
-    width: 196px;
+    width: 164px;
+    height: 30px;
   }
 
   .hero {
@@ -1853,7 +1918,15 @@ figure {
   }
 
   .hero-visual {
-    min-height: 280px;
+    height: 230px;
+    max-height: 230px;
+    min-height: 0;
+  }
+
+  .hero-photo {
+    height: 230px;
+    min-height: 0;
+    max-height: 230px;
   }
 
   .hero-actions .btn {
@@ -1862,6 +1935,10 @@ figure {
 
   .hero-stamp {
     display: none;
+  }
+
+  .process-heading {
+    font-size: clamp(1.45rem, 7vw, 1.65rem);
   }
 
   .services-grid,
@@ -1898,6 +1975,10 @@ figure {
   .contact-list li {
     grid-template-columns: 1fr;
     gap: 5px;
+  }
+
+  .contact-map {
+    min-height: 360px;
   }
 
   .footer-grid {
@@ -1947,7 +2028,7 @@ figure {
 .config-step-count {
   flex: none;
   padding: 6px 9px;
-  background: var(--ink);
+  background: var(--red);
   color: var(--white);
   font-family: var(--mono);
   font-size: 0.65rem;
@@ -2032,6 +2113,7 @@ figure {
 .config-service-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
   gap: 12px;
   margin-top: 26px;
 }
@@ -2041,7 +2123,7 @@ figure {
   display: grid;
   grid-template-columns: 42px minmax(0, 1fr) 18px;
   gap: 14px;
-  align-items: start;
+  align-items: center;
   padding: 18px;
   border: 1px solid var(--line);
   background: var(--paper);
@@ -2094,6 +2176,7 @@ figure {
 }
 
 .config-service__arrow {
+  align-self: center;
   color: var(--red);
   font-size: 1rem;
   opacity: 0;
@@ -2372,9 +2455,10 @@ figure {
 
 .project-sheet {
   border: 1px solid var(--line);
-  background: var(--ink);
-  color: var(--white);
-  box-shadow: var(--shadow-dark);
+  border-top: 3px solid var(--red);
+  background: var(--white);
+  color: var(--ink);
+  box-shadow: var(--shadow);
   overflow: hidden;
 }
 
@@ -2384,7 +2468,8 @@ figure {
   justify-content: space-between;
   gap: 16px;
   padding: 20px 22px;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  border-bottom: 1px solid var(--line);
+  background: var(--paper-2);
 }
 
 .sheet-head span {
@@ -2392,7 +2477,7 @@ figure {
   font-size: 0.65rem;
   letter-spacing: 0.16em;
   text-transform: uppercase;
-  color: rgba(255, 255, 255, 0.55);
+  color: var(--muted);
 }
 
 .sheet-head strong {
@@ -2412,7 +2497,7 @@ figure {
 .sheet-service__label {
   display: block;
   margin-bottom: 4px;
-  color: #ff6170;
+  color: var(--red);
   font-family: var(--mono);
   font-size: 0.62rem;
   letter-spacing: 0.14em;
@@ -2433,19 +2518,19 @@ figure {
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1px;
   margin-bottom: 20px;
-  background: rgba(255, 255, 255, 0.12);
-  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: var(--line);
+  border: 1px solid var(--line);
 }
 
 .sheet-metric {
   padding: 14px;
-  background: var(--ink);
+  background: var(--paper);
 }
 
 .sheet-metric span {
   display: block;
   margin-bottom: 4px;
-  color: rgba(255, 255, 255, 0.48);
+  color: var(--muted);
   font-family: var(--mono);
   font-size: 0.58rem;
   letter-spacing: 0.12em;
@@ -2462,7 +2547,7 @@ figure {
 .sheet-section {
   margin-top: 18px;
   padding-top: 18px;
-  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  border-top: 1px solid var(--line);
 }
 
 .sheet-section h4 {
@@ -2471,7 +2556,7 @@ figure {
   justify-content: space-between;
   gap: 12px;
   margin-bottom: 10px;
-  color: rgba(255, 255, 255, 0.56);
+  color: var(--muted);
   font-family: var(--mono);
   font-size: 0.62rem;
   font-weight: 600;
@@ -2487,21 +2572,22 @@ figure {
 
 .sheet-tag {
   padding: 5px 8px;
-  border: 1px solid rgba(255, 255, 255, 0.18);
-  color: rgba(255, 255, 255, 0.82);
+  border: 1px solid var(--line);
+  background: var(--paper);
+  color: var(--graphite);
   font-size: 0.73rem;
   line-height: 1.3;
 }
 
 .sheet-tag--empty {
-  color: rgba(255, 255, 255, 0.36);
+  color: var(--muted);
   border-style: dashed;
 }
 
 .sheet-list {
   display: grid;
   gap: 7px;
-  color: rgba(255, 255, 255, 0.76);
+  color: var(--graphite);
   font-size: 0.8rem;
   line-height: 1.45;
 }
@@ -2524,9 +2610,9 @@ figure {
 .sheet-disclaimer {
   margin-top: 18px;
   padding: 12px 14px;
-  border: 1px solid rgba(255, 255, 255, 0.14);
-  background: rgba(255, 255, 255, 0.04);
-  color: rgba(255, 255, 255, 0.55);
+  border: 1px solid var(--line);
+  background: var(--paper);
+  color: var(--muted);
   font-size: 0.72rem;
   line-height: 1.5;
 }
@@ -2565,15 +2651,15 @@ figure {
   min-height: 40px;
   padding: 8px 6px;
   font-size: 0.72rem;
-  background: transparent;
-  color: rgba(255, 255, 255, 0.76);
-  border-color: rgba(255, 255, 255, 0.18);
+  background: var(--white);
+  color: var(--graphite);
+  border-color: var(--line-strong);
 }
 
 .sheet-tools .btn:hover {
-  background: rgba(255, 255, 255, 0.1);
-  color: var(--white);
-  border-color: rgba(255, 255, 255, 0.34);
+  background: var(--paper-2);
+  color: var(--ink);
+  border-color: var(--graphite);
   box-shadow: none;
   transform: none;
 }
@@ -2589,13 +2675,13 @@ figure {
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  color: rgba(255, 255, 255, 0.62);
+  color: var(--muted);
   font-size: 0.74rem;
 }
 
 .confidence-bar {
   height: 4px;
-  background: rgba(255, 255, 255, 0.14);
+  background: var(--paper-3);
 }
 
 .confidence-bar span {
@@ -2677,15 +2763,16 @@ figure {
   position: relative;
   overflow: hidden;
   padding: clamp(64px, 8vw, 112px) 0 clamp(48px, 6vw, 74px);
-  background: var(--dark);
-  color: var(--white);
+  border-bottom: 1px solid var(--line);
+  background: var(--white);
+  color: var(--ink);
 }
 
 .page-hero::before {
   content: "";
   position: absolute;
   inset: 0;
-  background: radial-gradient(circle at 85% 20%, rgba(211, 17, 37, 0.18), transparent 32%);
+  background: radial-gradient(circle at 85% 20%, rgba(211, 17, 37, 0.08), transparent 34%);
   pointer-events: none;
 }
 
@@ -2702,7 +2789,7 @@ figure {
 }
 
 .page-hero .lead {
-  color: rgba(255, 255, 255, 0.7);
+  color: var(--graphite);
 }
 
 .breadcrumb {
@@ -2711,7 +2798,7 @@ figure {
   align-items: center;
   gap: 8px;
   margin-bottom: 26px;
-  color: rgba(255, 255, 255, 0.46);
+  color: var(--muted);
   font-family: var(--mono);
   font-size: 0.68rem;
   letter-spacing: 0.12em;
@@ -2719,7 +2806,7 @@ figure {
 }
 
 .breadcrumb a:hover {
-  color: var(--white);
+  color: var(--red);
 }
 
 .breadcrumb span {

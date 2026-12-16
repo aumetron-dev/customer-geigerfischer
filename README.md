@@ -15,7 +15,7 @@ auf ein Ingenieurbüro für Tragwerksplanung, Sanierung und Energieberatung.
 
 ## Was enthalten ist
 
-- **Startseite** (`index.html`): Hero mit Tragwerks-Axonometrie, Leistungsübersicht, interaktiver
+- **Startseite** (`index.html`): Hero mit Originalmotiv, Leistungsübersicht, interaktiver
   Projektkonfigurator, Projektauswahl, menschenzentriertes „Über uns“, Kontakt und Footer.
 - **Leistungen** (`leistungen.html`): Hochbau & Tragwerk, Sanierung, Energie & EnEV sowie
   SiGeKo & Objektüberwachung mit den belegten Leistungspunkten der bisherigen Website.
@@ -26,26 +26,28 @@ auf ein Ingenieurbüro für Tragwerksplanung, Sanierung und Energieberatung.
 - **Impressum** (`impressum.html`) und **Datenschutz** (`datenschutz.html`): auf die Vorschau
   zugeschnittene Rechtstexte.
 - **Projektkonfigurator** (`assets/js/config.js`, `assets/js/app.js`): fünf Schritte,
-  Live-Projektbogen, lokale Speicherung, Deep-Links, Teilen, Kopieren, Druck und E-Mail-Versand
+  Live-Projektbogen, Deep-Links, Teilen, Kopieren, Druck und E-Mail-Versand
   über `mailto:`.
 - **Originalarchiv** (`originals/`): Archivhinweise, Quellen und Import-Workflow für den
   vollständigen Snapshot der bisherigen öffentlichen Website.
 
 ## Designsystem
 
-Die Gestaltung greift die Markenfarben und die Typografie der bisherigen Website auf und
-übersetzt sie in eine eigenständige, redaktionell-technische Bildsprache:
+Die Gestaltung greift die überwiegend weiße Flächen, den roten Markenstreifen, das
+Original-Logo und die Typografie der bisherigen Website auf und übersetzt sie in eine
+eigenständige, redaktionelle Bildsprache:
 
 | Token | Wert | Herkunft |
 | --- | --- | --- |
 | Markenrot | `#d31125` | bisherige Website (`#d31128` / `#d31125`) |
-| Tiefschwarz | `#09090a` | bisherige Website (`#090909`) |
-| Papier | `#f7f5f0` / `#efebe4` | heller Hintergrund, warme Grautöne |
+| Text / Linien | `#0b0b0c` | dunkle Typografie, sparsam eingesetzt |
+| Weiß / Hellgrau | `#ffffff` / `#f5f5f3` | dominante Flächen der bisherigen Website |
 | Display-Schrift | Montserrat (lokal, WOFF2) | Open-Source-Ersatz für Century Gothic der bisherigen Website |
 | Lauftext | Inter (lokal, WOFF2) | neutrale, gut lesbare Begleitschrift (Open Source) |
 
-Alle Schriften, Grafiken und Skripte werden lokal geladen. Es gibt keine externen Schriftdienste,
-keine Analyse-Tools und keine eingebetteten Karten. Die Schriftdateien werden bei Bedarf über
+Alle Schriften, Grafiken und Skripte werden lokal geladen. Es gibt keine externen Schriftdienste
+und keine Analyse-Tools. Für die Standortanzeige im Kontaktbereich wird Google Maps eingebettet.
+Die Schriftdateien werden bei Bedarf über
 `.github/workflows/prepare-fonts.yml` als Latin-Subsets neu geladen und anschließend lokal
 committet.
 
@@ -67,7 +69,8 @@ erst nach Prüfung der Unterlagen und einem persönlichen Gespräch.
 Technische Eigenschaften:
 
 - vollständig clientseitig, keine Server-Kommunikation
-- Speicherung im Browser über `localStorage` (`gf-konfigurator-v1`), löschbar über „Neu starten“
+- keine dauerhafte Speicherung: Eingaben bleiben nur in der aktuellen Seitensitzung, ein Reload
+  setzt den Konfigurator auf den Startzustand zurück
 - Deep-Links wie `?service=hochbau#konfigurator`
 - E-Mail-Zusammenfassung über `mailto:info@geiger-fischer.de`
 - Kopieren, Teilen (Web Share API mit Fallback), Druck/PDF-Ansicht
@@ -114,6 +117,9 @@ Wichtige Hinweise aus der Quellprüfung:
 2. In `index.html` und `ueber-uns.html` die `src`-Pfade der jeweiligen `<img>`-Elemente auf die
    neuen Dateien umstellen und `alt` entsprechend anpassen.
 3. Die `<figcaption class="portrait-note">`-Hinweise auf „Porträt“ ändern oder entfernen.
+
+Das Original-Logo liegt als `assets/img/logo.png` (198 × 36 px, rote Blöcke links,
+„GEIGER - FISCHER“ oben und „Ingenieurpartnerschaft“ darunter) unverändert im Repository.
 
 ## Deployment
 

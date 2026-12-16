@@ -6,8 +6,8 @@
   <meta name="robots" content="noindex, nofollow">
   <title>Datenschutz · Geiger-Fischer Ingenieurpartnerschaft</title>
   <meta name="description" content="Datenschutzhinweise für die Geiger-Fischer Vorschau-Website mit lokalem Projektkonfigurator.">
-  <meta name="theme-color" content="#09090a">
-  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="assets/img/favicon.png" type="image/png">
   <link rel="preload" href="assets/fonts/Montserrat-Bold.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/Inter-Regular.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/css/style.css">
@@ -19,7 +19,7 @@
   <header class="site-header" id="siteHeader">
     <div class="container header-inner">
       <a class="brand" href="index.html" aria-label="Geiger-Fischer – zur Startseite">
-        <img class="brand-logo" src="assets/img/logo.svg" alt="Geiger-Fischer Ingenieurpartnerschaft" width="360" height="64">
+        <img class="brand-logo" src="assets/img/logo.png" alt="Geiger-Fischer Ingenieurpartnerschaft" width="198" height="36">
       </a>
       <nav class="primary-nav" aria-label="Hauptnavigation">
         <a href="index.html#ueber-uns">Über uns</a>
@@ -62,9 +62,9 @@
           <span>/</span>
           <span>Datenschutz</span>
         </div>
-        <div class="eyebrow eyebrow--light">Rechtliches</div>
+        <div class="eyebrow">Rechtliches</div>
         <h1 id="page-title">Datenschutz</h1>
-        <p class="lead lead--light">Wir nehmen den Schutz Ihrer Daten ernst – und halten diese Vorschau bewusst schlank.</p>
+        <p class="lead">Wir nehmen den Schutz Ihrer Daten ernst – und halten diese Vorschau bewusst schlank.</p>
       </div>
     </section>
 
@@ -76,6 +76,7 @@
           <a href="#hosting">Hosting</a>
           <a href="#konfigurator">Konfigurator</a>
           <a href="#kontakt">Kontakt</a>
+          <a href="#maps">Google Maps</a>
           <a href="#links">Externe Links</a>
           <a href="#rechte">Ihre Rechte</a>
           <a href="#vorschau">Hinweis zur Vorschau</a>
@@ -97,9 +98,11 @@
           <h2 id="grundsatz">Grundsatz dieser Vorschau</h2>
           <p>
             Diese Website ist eine statische Vorschau. Sie setzt bewusst keine Cookies, keine
-            Analyse- oder Tracking-Dienste, keine Marketing-Pixel und keine eingebetteten Karten ein.
+            Analyse- oder Tracking-Dienste und keine Marketing-Pixel ein.
             Schriften, Grafiken und Skripte werden ausschließlich lokal von dieser Website geladen;
-            es werden keine externen Schriftdienste oder Content Delivery Networks eingebunden.
+            es werden keine externen Schriftdienste oder Content Delivery Networks eingebunden. Die
+            Karte im Kontaktbereich wird als Google-Maps-Einbettung geladen; dazu finden Sie unten
+            weitere Hinweise.
           </p>
           <p>
             Ein Kontaktformular mit Server-Backend gibt es nicht. Der Projektkonfigurator arbeitet
@@ -129,23 +132,17 @@
             Wir haben keinen Einfluss auf die konkreten Server-Logs und deren Speicherdauer.
           </p>
 
-          <h2 id="konfigurator">Projektkonfigurator und lokale Speicherung</h2>
+          <h2 id="konfigurator">Projektkonfigurator ohne Speicherung</h2>
           <p>
-            Der Projektkonfigurator speichert Ihre Eingaben ausschließlich im lokalen Speicher Ihres
-            Browsers (<code>localStorage</code>, Schlüssel <code>gf-konfigurator-v1</code>). Dazu
-            gehören die gewählte Leistung, Objekt- und Flächenangaben, gewünschte Leistungspakete,
-            Zeitrahmen sowie die von Ihnen eingegebenen Kontaktdaten.
+            Der Projektkonfigurator hält Ihre Eingaben während der aktuellen Seitensitzung
+            ausschließlich im Arbeitsspeicher Ihres Browsers. Es erfolgt keine dauerhafte Speicherung
+            in <code>localStorage</code> oder Cookies. Beim Neuladen der Seite wird der Konfigurator
+            deshalb wieder auf den Startzustand zurückgesetzt.
           </p>
           <p>
-            Diese Daten bleiben auf Ihrem Gerät und werden nicht automatisch an uns oder Dritte
-            übermittelt. Sie dienen allein dazu, dass Sie beim Zurückkehren auf die Seite Ihre
-            Eingaben wiederfinden. Rechtsgrundlage ist Ihr berechtigtes Interesse an einer
-            komfortablen Nutzung (Art. 6 Abs. 1 lit. f DSGVO) beziehungsweise Ihre Einwilligung,
-            soweit Sie diese erteilen.
-          </p>
-          <p>
-            Sie können die gespeicherten Angaben jederzeit selbst löschen: im Konfigurator über
-            „Neu starten“ oder in den Einstellungen Ihres Browsers durch Löschen der Websitedaten.
+            Die Angaben werden nicht automatisch an uns oder Dritte übermittelt. Sobald Sie die
+            Seite neu laden oder schließen, sind die Eingaben verworfen. Über „Neu starten“ können
+            Sie den Konfigurator jederzeit auch innerhalb der Seite zurücksetzen.
           </p>
           <p>
             Wenn Sie am Ende des Konfigurators die E-Mail-Funktion nutzen, öffnet sich Ihr
@@ -169,14 +166,30 @@
             Bearbeitung erforderlich ist.
           </p>
 
+          <h2 id="maps">Google Maps</h2>
+          <p>
+            Im Kontaktbereich der Startseite ist eine interaktive Karte von Google Maps eingebettet,
+            um unseren Standort Im Tal 4 in Augsburg anzuzeigen. Anbieter ist die Google Ireland
+            Limited, Gordon House, Barrow Street, Dublin 4, Irland. Beim Laden der Karte können
+            insbesondere Ihre IP-Adresse, Geräte- und Browserinformationen sowie Standort- und
+            Nutzungsdaten an Google übertragen und dort verarbeitet werden. Wir haben keinen
+            Einfluss auf diese Verarbeitung.
+          </p>
+          <p>
+            Die Einbettung erfolgt auf Grundlage unseres berechtigten Interesses an einer
+            nutzerfreundlichen Darstellung unseres Standorts (Art. 6 Abs. 1 lit. f DSGVO). Weitere
+            Informationen finden Sie in der
+            <a href="https://policies.google.com/privacy?hl=de" target="_blank" rel="noopener">Datenschutzerklärung von Google</a>.
+          </p>
+
           <h2 id="links">Externe Links</h2>
           <p>
             Diese Website enthält Links zu externen Angeboten, etwa zur bisherigen Website
             <a href="https://www.geiger-fischer.de/" target="_blank" rel="noopener">geiger-fischer.de</a>,
             zur <a href="https://www.bayika.de/" target="_blank" rel="noopener">Bayerischen Ingenieurekammer Bau</a>
-            und zu OpenStreetMap (Routenplaner). Diese Inhalte werden nicht eingebettet, sondern
-            erst geöffnet, wenn Sie aktiv auf den Link klicken. Für die Datenverarbeitung auf den
-            verlinkten Seiten ist der jeweilige Anbieter verantwortlich.
+            sowie zu Google Maps (Routenplaner). Diese verlinkten Seiten werden erst geöffnet, wenn
+            Sie aktiv auf den Link klicken. Für die Datenverarbeitung auf den verlinkten Seiten ist
+            der jeweilige Anbieter verantwortlich.
           </p>
 
           <h2 id="rechte">Ihre Rechte</h2>
@@ -222,7 +235,7 @@
     <div class="container">
       <div class="footer-grid">
         <div class="footer-brand">
-          <img class="brand-logo" src="assets/img/logo.svg" alt="Geiger-Fischer Ingenieurpartnerschaft" width="360" height="64" loading="lazy">
+          <img class="brand-logo" src="assets/img/logo.png" alt="Geiger-Fischer Ingenieurpartnerschaft" width="198" height="36" loading="lazy">
           <p>Ingenieurpartnerschaft für Tragwerksplanung, Sanierung und Energieberatung in Augsburg – seit 1991.</p>
           <p class="footer-note">Konzept- und Vorschauversion. Originalinhalte sind im Referenzarchiv gesichert.</p>
         </div>
