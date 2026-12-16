@@ -1,35 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 800" width="640" height="800" role="img" aria-labelledby="phTitle phDesc">
-  <title id="phTitle">Illustratives Porträt von Hans Gretzinger</title>
-  <desc id="phDesc">Warme redaktionelle Illustration einer Person mit grauem Haar und grauem Sakko.</desc>
+  <title id="phTitle">Porträtplatzhalter</title>
+  <desc id="phDesc">Neutrale Silhouette als Platzhalter für ein Porträt.</desc>
   <defs>
     <linearGradient id="phBg" x1="0" y1="0" x2="0.8" y2="1">
-      <stop stop-color="#f7f8f7"/>
-      <stop offset="1" stop-color="#e0e5e1"/>
+      <stop stop-color="#f5f3ef"/>
+      <stop offset="1" stop-color="#e4e0d8"/>
     </linearGradient>
-    <pattern id="phGrid" width="36" height="36" patternUnits="userSpaceOnUse">
-      <path d="M36 0H0V36" fill="none" stroke="#161617" stroke-opacity=".055" stroke-width="1"/>
-    </pattern>
     <clipPath id="phClip"><rect width="640" height="800"/></clipPath>
   </defs>
   <g clip-path="url(#phClip)">
     <rect width="640" height="800" fill="url(#phBg)"/>
-    <rect width="640" height="800" fill="url(#phGrid)"/>
-    <circle cx="154" cy="202" r="208" fill="#d31125" fill-opacity=".06"/>
-    <path d="M54 700h532M54 728h532" stroke="#161617" stroke-opacity=".1" stroke-width="1"/>
-    <path d="M58 800c18-136 104-226 208-246l54 68 54-68c104 20 190 110 208 246Z" fill="#4b5661"/>
-    <path d="M254 556l66 68 66-68 42 42-28 202H240l-28-202Z" fill="#f6f8f8"/>
-    <path d="M268 564l52 60 52-60-20-28-32 32-32-32Z" fill="#dbe2e4"/>
-    <path d="M286 438h68v72c0 30-18 50-34 50s-34-20-34-50Z" fill="#d4a382"/>
-    <path d="M288 470c20 14 44 14 64 0v17c-20 11-44 11-64 0Z" fill="#b17859" fill-opacity=".36"/>
-    <ellipse cx="222" cy="350" rx="18" ry="24" fill="#e4bda0"/>
-    <ellipse cx="418" cy="350" rx="18" ry="24" fill="#e4bda0"/>
-    <ellipse cx="320" cy="346" rx="102" ry="130" fill="#e9c4a7"/>
-    <path d="M216 328c2-108 46-172 104-172 62 0 102 58 106 160-20-28-48-46-84-54-52-12-96 8-126 66Z" fill="#9a9993"/>
-    <path d="M226 328c-8 24-8 50 0 74M414 328c8 24 8 50 0 74" fill="none" stroke="#9a9993" stroke-width="10" stroke-linecap="round"/>
-    <path d="M268 348c10-7 24-7 34 0M358 348c10-7 24-7 34 0" fill="none" stroke="#3c322d" stroke-width="4" stroke-linecap="round"/>
-    <path d="M316 368c4 10 6 16 2 22" fill="none" stroke="#bc896b" stroke-width="3" stroke-linecap="round"/>
-    <path d="M292 410c16 12 40 12 56 0" fill="none" stroke="#965f4e" stroke-width="4" stroke-linecap="round"/>
-    <path d="M270 620l-34 180M370 620l34 180" stroke="#3b454f" stroke-width="3" fill="none"/>
-    <path d="M178 720h16v18h-16z" fill="#d31125"/>
+    <circle cx="320" cy="310" r="198" fill="#ffffff" fill-opacity=".32"/>
+    <path d="M292 356h56v105h-56z" fill="#c7c2b8"/>
+    <circle cx="320" cy="304" r="102" fill="#c7c2b8"/>
+    <path d="M112 800c8-182 96-318 208-366 112 48 200 184 208 366H112Z" fill="#c7c2b8"/>
   </g>
 </svg>

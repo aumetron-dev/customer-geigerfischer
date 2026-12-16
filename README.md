@@ -16,18 +16,25 @@ auf ein Ingenieurbüro für Tragwerksplanung, Sanierung und Energieberatung.
 ## Was enthalten ist
 
 - **Startseite** (`index.html`): Hero mit Originalmotiv, Leistungsübersicht, interaktiver
-  Projektkonfigurator, Projektauswahl, menschenzentriertes „Über uns“, Kontakt und Footer.
+  Projektkonfigurator, vollständiges Projektarchiv mit 124 Objekten, menschenzentriertes
+  „Über uns“, Kontakt und Footer.
 - **Leistungen** (`leistungen.html`): Hochbau & Tragwerk, Sanierung, Energie & EnEV sowie
   SiGeKo & Objektüberwachung mit den belegten Leistungspunkten der bisherigen Website.
 - **Über uns** (`ueber-uns.html`): Die Partner Bettina Geiger-Fischer und Axel Geiger mit
-  Porträt und ausführlichem Profil, die Gründergeneration Max Geiger und Hans Gretzinger –
-  jeweils mit Porträt und „Was ihn ausmacht“ –, Team und ein bewusst nachrangiger
+  Porträtplatzhalter und ausführlichem Profil, die Gründergeneration Max Geiger und Hans
+  Gretzinger – jeweils mit Porträtplatzhalter und „Was ihn ausmacht“ –, Team und ein bewusst
+  nachrangiger
   Technik-Abschnitt.
 - **Impressum** (`impressum.html`) und **Datenschutz** (`datenschutz.html`): auf die Vorschau
   zugeschnittene Rechtstexte.
 - **Projektkonfigurator** (`assets/js/config.js`, `assets/js/app.js`): fünf Schritte,
   Live-Projektbogen, Deep-Links, Teilen, Kopieren, Druck und E-Mail-Versand
   über `mailto:`.
+- **Projektarchiv** (`assets/js/projects-data.js`, `assets/js/projects.js`): alle 124 Objekte der
+  bisherigen Website (104 Projekte, 10 Sanierungen, 10 Einfamilienhäuser) mit lokalen Bildern,
+  Architekturbüros, Filter- und Suchfunktion sowie 29 PDF-Links zu 24 lokal gesicherten PDFs.
+- **Aumetron-Copyright**: Auf allen Seiten ist ein dezentes, leicht schräg gestelltes
+  Wasserzeichen `© Aumetron GmbH` im Hintergrund eingebunden.
 - **Originalarchiv** (`originals/`): Archivhinweise, Quellen und Import-Workflow für den
   vollständigen Snapshot der bisherigen öffentlichen Website.
 
@@ -100,17 +107,22 @@ Import-Trigger – nicht die 271 Asset-Dateien selbst.
 
 Wichtige Hinweise aus der Quellprüfung:
 
-- Die vier Porträt-SVGs sind ausdrücklich **illustrative Porträts**, keine Fotografien. Die
-  Beschreibungen „Was sie ausmacht“ sind aus den belegten Rollen, Abschlüssen und
-  Tätigkeitsfeldern abgeleitet und erfinden keine privaten Biografie-Details.
+- Die vier Porträt-SVGs sind bewusst **neutrale Porträtplatzhalter** mit einer einfachen
+  Silhouette, keine erkennbaren Porträts und keine Fotografien. Die Beschreibungen „Was sie
+  ausmacht“ sind aus den belegten Rollen, Abschlüssen und Tätigkeitsfeldern abgeleitet und
+  erfinden keine privaten Biografie-Details.
 - Die Teamseite nennt eine Person verkürzt als „Sandra Ba“. Der Name wurde exakt so übernommen.
 - Axel Geiger wird auf der bisherigen Website teils mit `B.Eng.`, teils mit `M.Eng.` geführt;
   hier wurde `B.Eng./M.Eng.` zusammengeführt.
 - Die bisherige Website nennt die EnEV 2014. Auf der neuen Seite wird ergänzend darauf
   hingewiesen, dass die Anforderungen heute maßgeblich im GEG geregelt sind.
-- Projekt- und Porträtgrafiken sind schematische Illustrationen, keine Fotos.
+- Die Projektbilder sind die Originalmotive der bisherigen Website und wurden für die lokale
+  Auslieferung als WebP optimiert unter `assets/img/projekte/` gesichert. Die 24 zugehörigen
+  Objekt-PDFs liegen unter `assets/pdf/`.
 
 ### Echte Porträts einsetzen
+
+Die bisherigen SVGs sind neutrale Platzhalter. Für echte Porträts:
 
 1. Fotos im Format 4:5 (empfohlen: mind. 1600 × 2000 px, WebP/JPG) unter
    `assets/img/` ablegen, z. B. `portrait-bettina.jpg`.
@@ -147,8 +159,9 @@ werden.
 ├── assets/
 │   ├── css/style.css
 │   ├── fonts/
-│   ├── img/
-│   └── js/config.js, app.js
+│   ├── img/projekte/          # 122 optimierte Projektmotive (WebP)
+│   ├── pdf/                   # 24 Objekt-PDFs
+│   └── js/config.js, app.js, projects-data.js, projects.js
 ├── originals/                 # Archivhinweise, Metadaten und Import-Trigger
 └── .github/workflows/
     ├── pages.yml              # GitHub-Pages-Deployment

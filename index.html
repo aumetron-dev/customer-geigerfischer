@@ -382,128 +382,47 @@
       <div class="container">
         <div class="section-head reveal">
           <div>
-            <div class="eyebrow">Projekte</div>
+            <div class="eyebrow">Projektarchiv</div>
             <h2 class="display-lg" id="projekte-title">Konstruktionen, die <span class="accent">bleiben.</span></h2>
           </div>
           <p class="lead">
-            Ein Auszug aus Projekten, die wir in Augsburg und der Region begleitet haben – vom
-            Wohnungsbau bis zur Infrastruktur.
+            124 Projekte aus über 30 Jahren – mit Aufnahmen und Entwürfen der beteiligten
+            Architekturbüros. Filtern Sie nach Bereich oder suchen Sie gezielt nach Ort, Projekt
+            oder Architektur.
           </p>
         </div>
 
-        <div class="projects-grid">
-          <article class="project-card reveal">
-            <div class="project-media">
-              <img src="assets/img/project-beethovenpark.svg" alt="Schematische Darstellung des Projekts Beethovenpark, Augsburg" width="800" height="560" loading="lazy">
-              <span class="project-type">Wohnungsbau</span>
-            </div>
-            <div class="project-body">
-              <h3>Beethovenpark, Augsburg</h3>
-              <div class="project-meta">
-                <span><strong>Ort:</strong> Augsburg</span>
-                <span><strong>Bauherr:</strong> St. Ulrichswerk</span>
-                <span><strong>Architektur:</strong> 3+Architekten, Augsburg</span>
-              </div>
-            </div>
-          </article>
-
-          <article class="project-card reveal reveal-delay-1">
-            <div class="project-media">
-              <img src="assets/img/project-innovationsbogen.svg" alt="Schematische Darstellung des Projekts Innovationsbogen, Augsburg" width="800" height="560" loading="lazy">
-              <span class="project-type">Büro &amp; Gewerbe</span>
-            </div>
-            <div class="project-body">
-              <h3>Innovationsbogen, Augsburg</h3>
-              <div class="project-meta">
-                <span><strong>Ort:</strong> Augsburg</span>
-                <span><strong>Bauherr:</strong> Walter Beteiligungen</span>
-                <span><strong>Architektur:</strong> Hadi Teherani Architects, Hamburg</span>
-              </div>
-            </div>
-          </article>
-
-          <article class="project-card reveal reveal-delay-2">
-            <div class="project-media">
-              <img src="assets/img/project-grenzstrasse.svg" alt="Schematische Darstellung des Projekts Grenzstraße, Augsburg" width="800" height="560" loading="lazy">
-              <span class="project-type">Wohnen &amp; Gewerbe</span>
-            </div>
-            <div class="project-body">
-              <h3>Grenzstraße, Augsburg</h3>
-              <div class="project-meta">
-                <span><strong>Ort:</strong> Augsburg</span>
-                <span><strong>Bauherr:</strong> Scherer Immobilien</span>
-                <span><strong>Architektur:</strong> 3+Architekten, Augsburg</span>
-              </div>
-            </div>
-          </article>
-
-          <article class="project-card reveal">
-            <div class="project-media">
-              <img src="assets/img/project-sortimo.svg" alt="Schematische Darstellung des Projekts Sortimo, Zusmarshausen" width="800" height="560" loading="lazy">
-              <span class="project-type">Industrie &amp; Logistik</span>
-            </div>
-            <div class="project-body">
-              <h3>Sortimo, Zusmarshausen</h3>
-              <div class="project-meta">
-                <span><strong>Ort:</strong> Zusmarshausen</span>
-                <span><strong>Bauherr:</strong> Sortimo International</span>
-                <span><strong>Architektur:</strong> KE-Alm, Augsburg</span>
-              </div>
-            </div>
-          </article>
-
-          <article class="project-card reveal reveal-delay-1">
-            <div class="project-media">
-              <img src="assets/img/project-wbl.svg" alt="Schematische Darstellung des Projekts WBL Günzstraße, Schwabmünchen" width="800" height="560" loading="lazy">
-              <span class="project-type">Wohnungsbau</span>
-            </div>
-            <div class="project-body">
-              <h3>WBL Günzstraße, Schwabmünchen</h3>
-              <div class="project-meta">
-                <span><strong>Ort:</strong> Schwabmünchen</span>
-                <span><strong>Bauherr:</strong> WBL Augsburg</span>
-                <span><strong>Architektur:</strong> Naujok Architekten, Schwabmünchen</span>
-              </div>
-            </div>
-          </article>
-
-          <article class="project-card reveal reveal-delay-2">
-            <div class="project-media">
-              <img src="assets/img/project-flughafen.svg" alt="Schematische Darstellung des Projekts Flughafen Feuerwehr, Augsburg" width="800" height="560" loading="lazy">
-              <span class="project-type">Infrastruktur</span>
-            </div>
-            <div class="project-body">
-              <h3>Flughafen Feuerwehr, Augsburg</h3>
-              <div class="project-meta">
-                <span><strong>Ort:</strong> Augsburg</span>
-                <span><strong>Bauherr:</strong> Augsburger Flughafen GmbH</span>
-                <span><strong>Architektur:</strong> Arnold Consult AG, Kissing</span>
-              </div>
-            </div>
-          </article>
+        <div class="projects-toolbar reveal">
+          <div class="project-filters" role="group" aria-label="Projekte nach Bereich filtern">
+            <button class="project-filter is-active" type="button" data-project-filter="all" aria-pressed="true">
+              Alle <span class="project-filter__count">124</span>
+            </button>
+            <button class="project-filter" type="button" data-project-filter="projekte" aria-pressed="false">
+              Projekte <span class="project-filter__count">104</span>
+            </button>
+            <button class="project-filter" type="button" data-project-filter="sanierungen" aria-pressed="false">
+              Sanierungen <span class="project-filter__count">10</span>
+            </button>
+            <button class="project-filter" type="button" data-project-filter="einfamilienhauser" aria-pressed="false">
+              Einfamilienhäuser <span class="project-filter__count">10</span>
+            </button>
+          </div>
+          <label class="projects-search" for="projectSearch">
+            <span class="projects-search__label">Suche</span>
+            <input id="projectSearch" type="search" placeholder="Projekt, Ort oder Architektur …" autocomplete="off">
+          </label>
         </div>
 
-        <div class="projects-more reveal" aria-label="Weitere Referenzen">
-          <a class="project-compact" href="https://www.geiger-fischer.de/projects/" target="_blank" rel="noopener">
-            <span><strong>WBL Gabelsbergerstraße</strong><span>Augsburg · WBL Augsburg</span></span>
-          </a>
-          <a class="project-compact" href="https://www.geiger-fischer.de/projects/" target="_blank" rel="noopener">
-            <span><strong>Dumberger Altmühl</strong><span>Schwabmünchen · Dumberger Bau</span></span>
-          </a>
-          <a class="project-compact" href="https://www.geiger-fischer.de/projects/" target="_blank" rel="noopener">
-            <span><strong>Zugspitzstraße</strong><span>Augsburg · Kompendium</span></span>
-          </a>
-          <a class="project-compact" href="https://www.geiger-fischer.de/projects/" target="_blank" rel="noopener">
-            <span><strong>DIBAG Augsburg</strong><span>Augsburg · DIBAG Industriebau AG</span></span>
-          </a>
-          <a class="project-compact" href="https://www.geiger-fischer.de/sanierungen/" target="_blank" rel="noopener">
-            <span><strong>Rosenau Kempten</strong><span>Kempten · Sanierung</span></span>
-          </a>
-          <a class="project-compact" href="https://www.geiger-fischer.de/sanierungen/" target="_blank" rel="noopener">
-            <span><strong>KiTa Friedberg</strong><span>Friedberg · Sanierung</span></span>
-          </a>
+        <div class="projects-status-row reveal">
+          <p class="projects-status" id="projectsStatus" aria-live="polite">124 Projekte im Archiv</p>
+          <p class="projects-hint">Bild anklicken für Vollansicht · PDFs öffnen in neuem Tab</p>
         </div>
-        <p class="projects-note">Projektgrafiken sind schematische Illustrationen für diese Konzeptvorschau – keine Fotografien. Weitere Referenzen finden Sie auf der bisherigen Website.</p>
+
+        <div class="projects-grid" id="projectsGrid"></div>
+        <p class="projects-empty" id="projectsEmpty" hidden>Keine Projekte gefunden. Bitte Suche oder Filter zurücksetzen.</p>
+        <noscript>
+          <p class="projects-noscript">Bitte JavaScript aktivieren, um das vollständige Projektarchiv zu durchsuchen.</p>
+        </noscript>
       </div>
     </section>
 
@@ -523,8 +442,8 @@
         <div class="people-lead people-lead--stack">
           <article class="founder-card reveal">
             <figure class="founder-portrait">
-              <img src="assets/img/portrait-bettina.svg" alt="Illustrative Porträtgrafik von Bettina Geiger-Fischer" width="640" height="800" loading="lazy">
-              <figcaption class="portrait-note">Illustratives Porträt</figcaption>
+              <img src="assets/img/portrait-bettina.svg" alt="Porträtplatzhalter für Bettina Geiger-Fischer" width="640" height="800" loading="lazy">
+              <figcaption class="portrait-note">Porträtplatzhalter</figcaption>
             </figure>
             <div class="founder-copy">
               <div class="founder-role">Partnerin · seit 2014</div>
@@ -554,8 +473,8 @@
 
           <article class="founder-card reveal">
             <figure class="founder-portrait">
-              <img src="assets/img/portrait-axel.svg" alt="Illustrative Porträtgrafik von Axel Geiger" width="640" height="800" loading="lazy">
-              <figcaption class="portrait-note">Illustratives Porträt</figcaption>
+              <img src="assets/img/portrait-axel.svg" alt="Porträtplatzhalter für Axel Geiger" width="640" height="800" loading="lazy">
+              <figcaption class="portrait-note">Porträtplatzhalter</figcaption>
             </figure>
             <div class="founder-copy">
               <div class="founder-role">Partner · seit 2014</div>
@@ -602,8 +521,8 @@
           <div class="founder-pair">
             <article class="founder-card founder-card--compact">
               <figure class="founder-portrait">
-                <img src="assets/img/portrait-max.svg" alt="Illustrative Porträtgrafik von Max Geiger" width="640" height="800" loading="lazy">
-                <figcaption class="portrait-note">Illustratives Porträt</figcaption>
+                <img src="assets/img/portrait-max.svg" alt="Porträtplatzhalter für Max Geiger" width="640" height="800" loading="lazy">
+                <figcaption class="portrait-note">Porträtplatzhalter</figcaption>
               </figure>
               <div class="founder-copy">
                 <div class="founder-role">Mitgründer · seit 1991</div>
@@ -626,8 +545,8 @@
             </article>
             <article class="founder-card founder-card--compact">
               <figure class="founder-portrait">
-                <img src="assets/img/portrait-hans.svg" alt="Illustrative Porträtgrafik von Hans Gretzinger" width="640" height="800" loading="lazy">
-                <figcaption class="portrait-note">Illustratives Porträt</figcaption>
+                <img src="assets/img/portrait-hans.svg" alt="Porträtplatzhalter für Hans Gretzinger" width="640" height="800" loading="lazy">
+                <figcaption class="portrait-note">Porträtplatzhalter</figcaption>
               </figure>
               <div class="founder-copy">
                 <div class="founder-role">Mitgründer · seit 1991</div>
@@ -795,8 +714,11 @@
     </div>
   </footer>
 
+  <div class="aumetron-watermark" aria-hidden="true">© Aumetron GmbH</div>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
   <script src="assets/js/config.js" defer></script>
+  <script src="assets/js/projects-data.js" defer></script>
   <script src="assets/js/app.js" defer></script>
+  <script src="assets/js/projects.js" defer></script>
 </body>
 </html>
