@@ -25,12 +25,14 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Verify and unpack archive
+      - name: Verify, unpack and finalize archive
         run: |
           cat .bootstrap/chunk-*.txt | base64 -d > /tmp/site.tar.xz
           echo "df76c0713f200b2378d52a6a79237d2020f65e3fe4b25ccc8263ff0be192a369  /tmp/site.tar.xz" | sha256sum -c -
           tar -xJf /tmp/site.tar.xz -C .
-          rm -rf .bootstrap .github/workflows/bootstrap-unpack.yml
+          git apply .bootstrap/finalize.patch
+          rm -rf .bootstrap
+          rm -f .github/workflows/bootstrap-unpack.yml
 
       - name: Download open-source fonts
         run: |
@@ -125,6 +127,7 @@ jobs:
           rsync -a \
             --exclude '.git' \
             --exclude '.github' \
+            --exclude '.bootstrap' \
             --exclude 'originals' \
             --exclude 'README.md' \
             ./ _site/
