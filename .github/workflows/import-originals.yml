@@ -1,0 +1,53 @@
+name: Import original website snapshot
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "originals/IMPORT_TRIGGER"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout target repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Clone capture branch
+        env:
+          SNAPSHOT_TOKEN: ${{ secrets.SNAPSHOT_TOKEN }}
+        run: |
+          if [ -z "$SNAPSHOT_TOKEN" ]; then
+            echo "::error::Repository secret SNAPSHOT_TOKEN is required to read the private capture branch."
+            exit 1
+          fi
+          trap 'rm -f "$HOME/.netrc"' EXIT
+          printf 'machine github.com\nlogin x-access-token\npassword %s\n' "$SNAPSHOT_TOKEN" > "$HOME/.netrc"
+          chmod 600 "$HOME/.netrc"
+          git clone --depth 1 --branch capture/geiger-fischer-20261216 \
+            https://github.com/thomastrumpp/oberland-elektro-konfigurator.git /tmp/reference
+
+      - name: Copy snapshot into originals
+        run: |
+          mkdir -p originals/geiger-fischer-20261216
+          cp -R /tmp/reference/snapshot/. originals/geiger-fischer-20261216/
+          cp /tmp/reference/.github/scripts/capture_geiger_fischer.py \
+            originals/geiger-fischer-20261216/capture_geiger_fischer.py
+
+      - name: Commit archive
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add originals/geiger-fischer-20261216
+          if git diff --cached --quiet; then
+            echo "Keine Änderungen zu archivieren."
+          else
+            git commit -m "Originalunterlagen von geiger-fischer.de archivieren"
+            git push
+          fi

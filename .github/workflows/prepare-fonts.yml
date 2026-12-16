@@ -1,40 +1,23 @@
-name: Bootstrap website and archive
+name: Prepare local open-source fonts
 
 on:
   push:
     branches: [main]
     paths:
-      - ".github/workflows/bootstrap-unpack.yml"
+      - ".github/workflows/prepare-fonts.yml"
   workflow_dispatch:
 
 permissions:
   contents: write
-  pages: write
-  id-token: write
-
-concurrency:
-  group: bootstrap-geigerfischer
-  cancel-in-progress: false
 
 jobs:
-  unpack:
+  fonts:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
 
-      - name: Verify, unpack and finalize archive
-        run: |
-          cat .bootstrap/chunk-*.txt | base64 -d > /tmp/site.tar.xz
-          echo "df76c0713f200b2378d52a6a79237d2020f65e3fe4b25ccc8263ff0be192a369  /tmp/site.tar.xz" | sha256sum -c -
-          tar -xJf /tmp/site.tar.xz -C .
-          git apply .bootstrap/finalize.patch
-          rm -rf .bootstrap
-          rm -f .github/workflows/bootstrap-unpack.yml
-
-      - name: Download open-source fonts
+      - name: Download Latin WOFF2 subsets from Google Fonts
         run: |
           python3 - <<'PY'
           import re
@@ -88,60 +71,16 @@ jobs:
               print(f"{filename}: {target.stat().st_size} bytes")
           PY
 
-      - name: Archive original website snapshot
-        run: |
-          git clone --depth 1 --branch capture/geiger-fischer-20261216 \
-            https://github.com/thomastrumpp/oberland-elektro-konfigurator.git /tmp/reference
-          mkdir -p originals/geiger-fischer-20261216
-          cp -R /tmp/reference/snapshot/. originals/geiger-fischer-20261216/
-          cp /tmp/reference/.github/scripts/capture_geiger_fischer.py \
-            originals/geiger-fischer-20261216/capture_geiger_fischer.py
-
-      - name: Commit website and archive
+      - name: Commit fonts
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A
+          git add assets/fonts/Inter-Regular.woff2 \
+                  assets/fonts/Montserrat-SemiBold.woff2 \
+                  assets/fonts/Montserrat-Bold.woff2
           if git diff --cached --quiet; then
-            echo "Keine Änderungen."
+            echo "Keine Schriftänderungen."
           else
-            git commit -m "Geiger-Fischer Website, Schriften und Originalarchiv einrichten"
-            git push origin HEAD:main
+            git commit -m "Lokale Open-Source-Schriften ergänzen"
+            git push
           fi
-
-  deploy:
-    needs: unpack
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - name: Checkout latest main
-        uses: actions/checkout@v4
-        with:
-          ref: main
-
-      - name: Prepare static site
-        run: |
-          mkdir -p _site
-          rsync -a \
-            --exclude '.git' \
-            --exclude '.github' \
-            --exclude '.bootstrap' \
-            --exclude 'originals' \
-            --exclude 'README.md' \
-            ./ _site/
-
-      - name: Configure Pages
-        uses: actions/configure-pages@v5
-        with:
-          enablement: true
-
-      - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: _site
-
-      - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v4

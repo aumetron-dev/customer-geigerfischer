@@ -1,0 +1,2 @@
+Dieser Trigger löst den einmaligen Import des Snapshots in originals/geiger-fischer-20261216/
+über .github/workflows/import-originals.yml aus.
