@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 800">
+  <defs>
+    <pattern id="aGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#111" stroke-opacity=".07" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="aFade" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#e9eceb"/>
+      <stop offset="1" stop-color="#ced5d3"/>
+    </linearGradient>
+    <clipPath id="aFrame"><rect width="640" height="800"/></clipPath>
+  </defs>
+  <g clip-path="url(#aFrame)">
+    <rect width="640" height="800" fill="url(#aFade)"/>
+    <rect width="640" height="800" fill="url(#aGrid)"/>
+    <circle cx="170" cy="220" r="230" fill="#d31125" fill-opacity=".1"/>
+    <path d="M-50 700C90 580 210 534 320 534S560 604 690 780V860H-50Z" fill="#161617"/>
+    <path d="M242 534c6-80 40-126 78-126s72 46 78 126c-34 32-122 32-156 0Z" fill="#161617"/>
+    <path d="M274 352c0-102 38-170 92-170 58 0 98 74 98 178 0 70-10 130-44 178-32 46-80 66-116 48-36-18-38-64-34-104 4-46 4-80 4-130Z" fill="#161617"/>
+    <path d="M282 310c26-52 70-83 134-83 30 0 54 15 67 40" fill="none" stroke="#e9eceb" stroke-opacity=".3" stroke-width="2"/>
+    <path d="M298 326h52v34h-52zM370 326h58v34h-58z" fill="none" stroke="#e9eceb" stroke-opacity=".46" stroke-width="2.4"/>
+    <path d="M350 343h20" stroke="#e9eceb" stroke-opacity=".46" stroke-width="2.4"/>
+    <path d="M286 430c32 38 94 70 172 74" fill="none" stroke="#d31125" stroke-width="4"/>
+    <path d="M274 452c38 48 112 90 194 94" fill="none" stroke="#e9eceb" stroke-opacity=".28" stroke-width="2"/>
+    <path d="M262 478c42 54 126 100 214 104" fill="none" stroke="#e9eceb" stroke-opacity=".16" stroke-width="2"/>
+    <rect x="56" y="56" width="12" height="112" fill="#d31125"/>
+    <text x="84" y="72" font-family="Inter, Arial, sans-serif" font-size="11" letter-spacing="2.8" fill="#161617" fill-opacity=".65">PARTNER · SEIT 2014</text>
+    <text x="84" y="94" font-family="Montserrat, Arial, sans-serif" font-weight="700" font-size="22" letter-spacing="1.2" fill="#161617">AXEL</text>
+    <text x="84" y="120" font-family="Montserrat, Arial, sans-serif" font-weight="700" font-size="22" letter-spacing="1.2" fill="#161617">GEIGER</text>
+    <text x="56" y="742" font-family="Inter, Arial, sans-serif" font-size="11" letter-spacing="2.4" fill="#e9eceb" fill-opacity=".72">DIPL.-ING. (FH) · B.ENG. · M.ENG. · BERATENDER INGENIEUR BYIK</text>
+    <circle cx="552" cy="688" r="44" fill="none" stroke="#e9eceb" stroke-opacity=".45"/>
+    <text x="552" y="696" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-weight="700" font-size="20" fill="#e9eceb">AG</text>
+  </g>
+</svg>
