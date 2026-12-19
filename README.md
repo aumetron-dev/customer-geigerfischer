@@ -7,7 +7,7 @@ des Konfigurators aus
 [thomastrumpp/oberland-elektro-konfigurator](https://github.com/thomastrumpp/oberland-elektro-konfigurator)
 auf ein Ingenieurbüro für Tragwerksplanung, Sanierung und Energieberatung.
 
-**Vorschau:** <https://thomastrumpp.github.io/geigerfischer/>
+**Vorschau:** <https://aumetron-dev.github.io/customer-geigerfischer/>
 
 > Diese Seite ist eine Vorschau (`noindex, nofollow`) und ersetzt nicht die offizielle Website.
 > Vor einer Veröffentlichung unter der offiziellen Domain müssen Inhalte, Rechtstexte und echte
